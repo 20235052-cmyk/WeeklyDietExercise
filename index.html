@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet & Exercise Tracker</title>
+</head>
+<body>
+    <table width="90%" align="center" cellpadding="6" cellspacing="0">
+        <tr>
+            <td colspan="2" align="center" bgcolor="navyblue">
+         <h1>Weekly Diet & Exercise Tracker</h1>
+         <h4>Monitor your meals and workouts for a healthier lifestyle.</h4>
+         </td>
+        </tr>
+        <tr>
+            <td width="50%">
+                <form action="#">
+                   <fieldset>
+                   <table cellpadding="4"  border="0">
+                   <legend><b>Personal Info</b></legend>
+                   <table cellpadding="4" cellspacing="">
+                   <tr><td>Name:</td><td><input type="text" name="name" required></td></tr>
+                   <tr><td>Age:</td><td><input type="number" name="age" min="10"></td></tr>
+                   <tr>
+                    <td>Gender:</td>
+                    <td>                                             
+                    <select name="gender">
+                    <option value="">Select</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                  </select>
+                    </td>
+                   </tr>
+                   </td>  
+                   </table>
+                   </fieldset>
+                   <br>
+                    <fieldset>
+            <legend><b>Diet Tracking (Mon–Fri)</b></legend>
+            <table cellpadding="4" cellspacing="0" border="1">
+              <tr><th>Day</th><th>Calories</th></tr>
+              <tr><td>Mon</td><td><input type="number" name="mon" min="0"></td></tr>
+              <tr><td>Tue</td><td><input type="number" name="tue" min="0"></td></tr>
+              <tr><td>Wed</td><td><input type="number" name="wed" min="0"></td></tr>
+              <tr><td>Thu</td><td><input type="number" name="thu" min="0"></td></tr>
+              <tr><td>Fri</td><td><input type="number" name="fri" min="0"></td></tr>
+            </table>
+          </fieldset>
+          <br>
+          <fieldset>
+            <legend><b>Excercise (Mon–Fri)</b></legend>
+            <table cellpadding="4" cellspacing="0" border="1">
+              <tr><th>Day</th><th>Minutes</th></tr>
+              <tr><td>Mon</td><td><input type="number" name="mon" min="0"></td></tr>
+              <tr><td>Tue</td><td><input type="number" name="tue" min="0"></td></tr>
+              <tr><td>Wed</td><td><input type="number" name="wed" min="0"></td></tr>
+              <tr><td>Thu</td><td><input type="number" name="thu" min="0"></td></tr>
+              <tr><td>Fri</td><td><input type="number" name="fri" min="0"></td></tr>
+            </table>
+            
+          </fieldset>
+                   </fieldset>
+                   <br>
+                   <input type="submit" value="Submit">
+                   <input type="reset" value="Reset">
+
+                </form>
+            </td>
+            <td width="50%" align="center">
+                <iframe width="700" height="500" src="https://www.youtube.com/embed/watch?v=UgxijCXDYGM" allowfullscreen></iframe>
+                <p>Watch this video for an inspiration or make it as a guide.</p>
+                <p>Note: You don't have to exactly follow this video</p>
+                
+              </td>
+        </tr>
+    </table>
+</body>
+</html>
+
